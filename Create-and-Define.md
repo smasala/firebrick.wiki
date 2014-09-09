@@ -37,3 +37,15 @@ Will load the file under the following path:
 ##Create a Controller
 
 `Firebrick.create("MyApp.controller.MyController");` will load the controller and call the init function
+
+## Extending a defined class
+When creating a class using `Firebrick.create()`, the second parameter `config` can be used to extend the class that was defined by the same name.
+
+```
+    Firebrick.create("MyApp.controller.MyController", {
+        init: function(){
+             //here I will write my newly overwritten init function procedure
+        }
+        ... // inherited from MyController
+    });
+```
