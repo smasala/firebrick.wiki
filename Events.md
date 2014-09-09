@@ -31,12 +31,12 @@ init:function(){
         "#myselector":{
             click:this.whenClick,
             furtherEvents:this.someFunction
-        }
+        },
         scope:this
     }),
 
     whenClick:function(event, element){
-        console.info("something has been clicked")
+        console.info("something has been clicked");
     }
 
 }
