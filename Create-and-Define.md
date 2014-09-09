@@ -15,6 +15,9 @@
             })
             this.callParent();
         }
-    })
+    });
 ```
 
+##Create a Controller
+
+`Firebrick.create("MyApp.controller.MyController");` will load the controller and call the init function
