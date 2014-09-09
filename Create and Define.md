@@ -1,5 +1,21 @@
 #Controllers
 
+## Creating a class of some type
+
+When creating a controller, store or view - the name of the class is also that of its path.
+
+For example:
+
+```
+    FireBrick.create("MyApp.controllers.MyController");
+```
+
+Will load the file under the following path:
+```
+    /{MyApp}/controllers/MyController.js
+````
+`{MyApp}` will be replaced with that specified in Firebrick.ready
+
 ##Defining Controllers
 
 ```
