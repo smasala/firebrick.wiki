@@ -46,7 +46,8 @@ init:function(){
 All objects that extend from `Firebrick.class.Base` also have the ability to set listeners and fireevents
 
 ```
-myController.addListener("myEvent", someMethod);
+myController.on("myEvent", someMethod);
+myController.fireEvent("myEvent", args...);
 ```
 ### Classes with events
 * Controllers
