@@ -32,7 +32,7 @@ If you have worked with ExtJS before, you will find some basic similarities in s
             path:"/js"
         },
         go:function(){
-            //Do you thing
+            //Do your thing
         }
     });
 ```
