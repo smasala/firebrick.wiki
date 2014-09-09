@@ -1,4 +1,8 @@
-#Welcome to the Firebrick wiki!
+#Welcome to the Firebrick Wiki!
+
+## Example
+
+[See it in action](https://github.com/smasala/firebrick/tree/master/todomvc-example)
 
 ##Usage
 
