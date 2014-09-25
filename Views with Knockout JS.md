@@ -1,18 +1,17 @@
 #Views
 
-Views in Firebrick use Rivets JS templating
+Views in Firebrick use Knockout JS templates
 
 Unlike controllers and stores etc, you cannot define a view in the same way using `Firebrick.define(name, config)`.
 
 ## Create a View
-Firstly create your rivet template and save the file as an .html
+Firstly create your KO template and save the file as an .html
 
 Create the view by calling:
 
 ```
     Firebrick.createView("MyApp.views.MyView", {
-        data:{},// data you wish to bind to the view - this data is automatically converted into a store with records
-        controller: this, //controller you wish to bind to the view
+        store:{}, //JS object or store your wish to bind to your tpl
         target:"div#viewholder", //where you wish to render the view - simple jquery selector or object
         autoRender: true || false 
     });
@@ -20,4 +19,4 @@ Create the view by calling:
 
 ## Defining a Template
 
-How to define a view template please visit [Rivetjs.com](http://www.rivetsjs.com)
+How to define a view template please visit [Knockoutjs.com](http://knockoutjs.com/)
