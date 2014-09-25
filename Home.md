@@ -18,7 +18,7 @@ If you have worked with ExtJS before, you will find some basic similarities in s
 
 ##Usage
 
-* Load jQuery and Rivets and Firebrick in the correct order
+* Load dependencies and Firebrick in the correct order
 ```
     <script src="bower_components/jquery/jquery.min.js" type="text/javascript"></script>
     <script src="bower_components/knockoutjs/dist/knockout.js" type="text/javascript"></script>
