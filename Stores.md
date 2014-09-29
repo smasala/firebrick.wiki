@@ -1,1 +1,18 @@
-...
+# Stores
+
+## Creating a store
+
+```
+Firebrick.create("Myapp.stores.MyStore", {
+    extend:"Firebrick.store.Base",
+    url:"/data/users.json",
+    root:"users",
+    autoLoad:true
+});
+```
+
+## Fetching a store
+
+```
+Firebrick.createStore("Myapp.stores.MyStore");
+```
