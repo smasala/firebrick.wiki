@@ -11,7 +11,7 @@ Firebrick.create("Myapp.stores.MyStore", {
 });
 ```
 
-## Fetching a store
+## Using a defined store
 
 ```
 Firebrick.createStore("Myapp.stores.MyStore");
