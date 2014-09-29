@@ -8,7 +8,7 @@ Application wide events can listened and fired using
 
 Listen:
 ```
-    Firebrick.addListener("myEvent", function(){
+    Firebrick.addListener("myEvent", function(args){
         //Do your thing
     });
 ```
