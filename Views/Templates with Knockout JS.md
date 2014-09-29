@@ -1,4 +1,4 @@
-#Views
+#Views & Templates
 
 Views in Firebrick use Knockout JS templates
 
@@ -15,6 +15,14 @@ Create the view by calling:
         target:"div#viewholder", //where you wish to render the view - simple jquery selector or object
         autoRender: true || false 
     });
+```
+
+## Accessing the View
+
+if you need to access the view (created) at any time, you can do so by calling
+
+```
+Firebrick.getView("MyApp.views.MyView");
 ```
 
 ## Defining a Template
