@@ -20,7 +20,7 @@ Will load the file under the following path:
 
 ```
     Firebrick.define("MyApp.controllers.MyController",{
-        extends:"Firebrick.controller.Base",
+        extend:"Firebrick.controller.Base",
         //Init function is called when creating the controller Firebrick.create() or if it is a requirement in Firebrick.ready()
         init:function(){
             this.app.on({
