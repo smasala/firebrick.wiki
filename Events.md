@@ -53,4 +53,3 @@ myController.fireEvent("myEvent", args...);
 * Controllers
 * Views
 * Stores
-    * Records
