@@ -18,7 +18,7 @@ Another way to simply return the class it to use `Firebrick.get("nameofclass")`
 ##Defining/Creating Controllers
 
 ```
-    Firebrick.define("MyApp.controllers.MyController",{
+    Firebrick.{create|define}("MyApp.controllers.MyController",{
         extend:"Firebrick.controller.Base",
         init:function(){
             this.app.on({
