@@ -60,4 +60,6 @@ Firebrick.getView("MyApp.views.MyView");
 
 ## Defining a Template
 
-How to define a view template please visit [Knockoutjs.com](http://knockoutjs.com/)
+In Firebrick, Knockout templates are defined in separate HTML files. As shown above these templates are then loaded by called `Firebrick.createView(...)`.
+
+How to define a knockout template please visit [Knockoutjs.com](http://knockoutjs.com/)
