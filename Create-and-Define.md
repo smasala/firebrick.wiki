@@ -32,10 +32,6 @@ Another way to simply return the class it to use `Firebrick.get("nameofclass")`
     });
 ```
 
-##Create a Controller
-
-`Firebrick.create("MyApp.controller.MyController");` will load the controller and call the init function
-
 ## Extending a defined class
 When creating a class using `Firebrick.create()`, the second parameter `config` can be used to extend the class that was defined by the same name.
 
