@@ -14,7 +14,7 @@ If you have worked with ExtJS before, you will find some basic similarities in s
 
 ## Example
 
-[See it in action](http//demo.firebrickjs.com)
+[See it in action](http://demo.firebrickjs.com)
 
 ##Usage
 
