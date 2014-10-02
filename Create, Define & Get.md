@@ -33,13 +33,29 @@ Another way to simply return the class it to use `Firebrick.get("nameofclass")`
 ```
 
 ## Extending a defined class
-When creating a class using `Firebrick.create()`, the second parameter `config` can be used to extend the class that was defined by the same name.
+Extend defined/created classed with the parameter `extend`:
 
 ```
-    Firebrick.create("MyApp.controller.MyController", {
-        init: function(){
-             //here I will write my newly overwritten init function procedure
-        }
-        ... // inherited from MyController
-    });
+var a = Firebrick.define("A", {
+      name: "bob",
+      age: 120
+});
+
+var b = Firebrick.create("B", {
+      extend:"A",
+      surname: "xyz",
+      age: 50 //overwrites A.age
+});
+
+console.info(b)
+
+/*** output ***/
+Object{
+    _classname:"B",
+    _super: Object { name="bob", _classname="A", age: 120},
+    extend: "A",
+    name: "bob",
+    surname: "xyz",
+    age: 50
+}
 ```
