@@ -17,6 +17,39 @@ Create the view by calling:
     });
 ```
 
+### Sub-views
+
+Since v0.5.0, sub views are supported by Firebrick.js. What is a subview? A sub view is a view that is dependant on another view loading first.
+
+The parameter `subViews` takes a `string`, `array of strings`, `view object` or an `array of view objects`
+
+**Note:** when passing an array - you can mix it between `strings` and `view objects`
+
+Example:
+```
+    Firebrick.createView("MyApp.views.MyView", {
+        target:"div#viewholder", //where you wish to render the view - simple jquery selector or object
+        subViews:Firebrick.createView("MyApp.view.Form", {
+             target: "div#viewholder .viewholdercontent",
+             store: ...
+        })
+    });
+```
+
+`subViews` declared just by name are loaded but not rendered as no target has been given. These views can be accessed at a later time with `Firebrick.getView( ... )`
+
+Example:
+```
+    Firebrick.createView("MyApp.views.MyView", {
+        target:"div#viewholder", //where you wish to render the view - simple jquery selector or object
+        subViews:"MyApp.view.Form"
+    });
+```
+Get `"MyApp.view.Form"` view:
+
+`Firebrick.getView("MyApp.view.Form")` or via its parent `Firebrick.createView("MyApp.views.MyView").subViews`
+
+
 ## Accessing the View
 
 if you need to access the view (created) at any time, you can do so by calling
