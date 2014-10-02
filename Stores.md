@@ -7,9 +7,14 @@ Firebrick.create("Myapp.stores.MyStore", {
     extend:"Firebrick.store.Base",
     url:"/data/users.json",
     root:"users",
-    autoLoad:true
+    autoLoad:true //load on create
 });
 ```
+
+## Defining a store
+
+Use `Firebrick.define` to define a store. If `autoLoad:true` (default), then the store will load when it is created with `Firebrick.create(...)`
+
 
 ## Using a defined store
 
