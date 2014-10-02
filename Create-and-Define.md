@@ -2,26 +2,24 @@
 
 ## Creating a class of some type
 
-When creating a controller, store or view - the name of the class is also that of its path.
-
-For example:
+Classes (Stores, Controller or Custom Class) can be created with the following functions:
 
 ```
-    FireBrick.create("MyApp.controllers.MyController");
+Firebrick.create("MyClass", { .. optional configuration .. }); //init() is called after creation
+Firebrick.define("MyClass", { .. optional configuration .. });
 ```
 
-Will load the file under the following path:
-```
-    /{MyApp}/controllers/MyController.js
-````
-`{MyApp}` will be replaced with that specified in Firebrick.ready
+## Getting a defined or created class
 
-##Defining Controllers
+Calling `Firebrick.create()` with the same name of an already defined/created class will not create a new one but will call `init()` on that class again
+
+Another way to simply return the class it to use `Firebrick.get("nameofclass")`
+
+##Defining/Creating Controllers
 
 ```
     Firebrick.define("MyApp.controllers.MyController",{
         extend:"Firebrick.controller.Base",
-        //Init function is called when creating the controller Firebrick.create() or if it is a requirement in Firebrick.ready()
         init:function(){
             this.app.on({
                 "jquery selector":{
@@ -29,7 +27,7 @@ Will load the file under the following path:
                  },
                  scope:this
             })
-            this.callParent();
+            this.callParent(); //important
         }
     });
 ```
