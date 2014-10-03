@@ -29,14 +29,16 @@ Example:
 ```
     Firebrick.createView("MyApp.views.MyView", {
         target:"div#viewholder", //where you wish to render the view - simple jquery selector or object
-        subViews:Firebrick.createView("MyApp.view.Form", {
+        subViews:Firebrick.defineView("MyApp.view.Form", {
              target: "div#viewholder .viewholdercontent",
              store: ...
         })
     });
 ```
 
-`subViews` declared just by name are loaded but not rendered as no target has been given. These views can be accessed at a later time with `Firebrick.getView( ... )`
+**Note:** 
+* `subViews` are to be `defined` not `created`. When the parent view has been created it will initialise all the subViews automatically. 
+* `subViews` declared just by name are loaded but not rendered as no target has been given. These views can be accessed at a later time with `Firebrick.getView( ... )`
 
 Example:
 ```
@@ -47,7 +49,7 @@ Example:
 ```
 Get `"MyApp.view.Form"` view:
 
-`Firebrick.getView("MyApp.view.Form")` or via its parent `Firebrick.createView("MyApp.views.MyView").subViews`
+`Firebrick.getView("MyApp.view.Form")` or via its parent `Firebrick.getView("MyApp.views.MyView").subViews`
 
 
 ## Accessing the View
