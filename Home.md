@@ -1,4 +1,4 @@
-#Welcome to the Firebrick Wiki!
+Firebrick!
 
 Firebrick JS is a JavaScript Framework powered by jQuery, Bootstrap, Knockout JS and Require JS. It allows developers to produce code in a structured manner.
 
