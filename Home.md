@@ -18,7 +18,53 @@ If you have worked with ExtJS before, you will find some basic similarities in s
 
 ##Usage
 
-* Load dependencies and Firebrick in the correct order
+###Require JS
+
+```
+	<!-- Bootstrap -->
+	<link rel="stylesheet" href="bower_components/bootstrap/dist/css/bootstrap.css" />
+	<link rel="stylesheet" href="bower_components/bootstrap/dist/css/bootstrap-theme.css" />
+	
+	<!-- Firebrick JS -->
+	<link rel="stylesheet" href="bower_components/firebrick/firebrick.css" />
+
+	<!-- Require JS and App Start -->
+	<script data-main="js/app" src="bower_components/requirejs/require.js"></script>
+```
+
+* Create you application
+
+```
+	require.config({
+		paths:{
+			"jquery": "../bower_components/jquery/jquery",
+			"knockout": "../bower_components/knockoutjs/dist/knockout",
+			"knockout-mapping": "../bower_components/knockout-mapping/knockout.mapping",
+			"firebrick": "../bower_components/firebrick/firebrick",
+			"bootstrap": "../bower_components/bootstrap/dist/js/bootstrap.min",
+		},
+		shim:{
+			"knockout-mapping": ["knockout"],
+			"bootstrap": ["jquery"],
+		}
+	});
+
+    require(["firebrick"], function(){
+		Firebrick.ready({
+			app:{
+				name:"MyApp",
+				path:"/js"
+			},
+			go:function(){
+				//Do your thing
+			}
+		});
+    });
+
+```
+
+###Manually
+
 ```
 	<!-- jQuery -->
 	<script src="bower_components/jquery/jquery.js" type="text/javascript"></script>
@@ -42,13 +88,13 @@ If you have worked with ExtJS before, you will find some basic similarities in s
 ```
 * Create you application
 ```
-    Firebrick.ready({
-        app:{
-            name:"MyApp",
-            path:"/js"
-        },
-        go:function(){
-            //Do your thing
-        }
-    });
+	Firebrick.ready({
+		app:{
+			name:"MyApp",
+			path:"/js"
+		},
+		go:function(){
+			//Do your thing
+		}
+	});
 ```
