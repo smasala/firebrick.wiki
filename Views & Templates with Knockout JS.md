@@ -11,9 +11,9 @@ Create the view by calling:
 
 ```
     Firebrick.createView("MyApp.views.MyView", {
-        store:{}, //JS object or store your wish to bind to your tpl
+        store:{}, //JS object or store your wish to bind to your tpl (optional)
         target:"div#viewholder", //where you wish to render the view - simple jquery selector or object
-        autoRender: true || false 
+        autoRender: true || false (defaults true)
     });
 ```
 
