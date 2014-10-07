@@ -6,7 +6,7 @@ The same way controllers are created or defined, use `Firebrick.create()` or `Fi
 
 ## Using Stores
 
-Once you have used your store and required it with an AMD loader (if the store is defined in a separate file) you can get the store instance with `Firebrick.createStore("thestorename", { extra optional parameters})`
+Once you have created your store and required it with an AMD loader (if the store is defined in a separate file) you can get the store instance with `Firebrick.createStore("thestorename", { extra optional parameters})`
 
 ##Example
 
