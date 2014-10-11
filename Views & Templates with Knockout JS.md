@@ -69,6 +69,10 @@ if you need to access the view (created) at any time, you can do so by calling
 Firebrick.get("MyApp.views.MyView");
 ```
 
+## Re-Render An Unbound/Already Created View
+
+If you have created a view and it has been `unbound` from the dom and you wish to re-render the view, call `Firebrick.get("MyApp.views.MyView").render()`
+
 ## Defining a Template
 
 In Firebrick, Knockout templates are defined in separate HTML files. As shown above these templates are then loaded by called `Firebrick.createView(...)`.
