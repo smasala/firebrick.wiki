@@ -1,4 +1,4 @@
-#Start Application Basic
+#Basic Application Start
 http://jsfiddle.net/smasala/8g7tqsdp/
 
 #Controllers
