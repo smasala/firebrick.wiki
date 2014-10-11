@@ -17,6 +17,15 @@ Create the view by calling:
     });
 ```
 
+`createView()` and `defineView()` are shorthand functions of:
+```
+    Firebrick.{create|define}("MyApp.view.MyView", {
+        extend:'Firebrick.view.Base',
+        ....
+    });
+```
+
+
 ### Sub-views
 
 Since v0.5.0, sub views are supported by Firebrick.js. What is a subview? A sub view is a view that is dependant on another view loading first.
