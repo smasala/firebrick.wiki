@@ -38,7 +38,7 @@ Example:
 
 **Note:** 
 * `subViews` are to be `defined` not `created`. When the parent view has been created it will initialise all the subViews automatically. 
-* `subViews` declared just by name are loaded but not rendered as no target has been given. These views can be accessed at a later time with `Firebrick.getView( ... )`
+* `subViews` declared just by name are loaded but not rendered as no target has been given. These views can be accessed at a later time with `Firebrick.get( ... )`
 
 Example:
 ```
@@ -49,7 +49,7 @@ Example:
 ```
 Get `"MyApp.view.Form"` view:
 
-`Firebrick.getView("MyApp.view.Form")` or via its parent `Firebrick.getView("MyApp.views.MyView").subViews`
+`Firebrick.get("MyApp.view.Form")` or via its parent `Firebrick.get("MyApp.views.MyView").subViews`
 
 
 ## Accessing the View
@@ -57,7 +57,7 @@ Get `"MyApp.view.Form"` view:
 if you need to access the view (created) at any time, you can do so by calling
 
 ```
-Firebrick.getView("MyApp.views.MyView");
+Firebrick.get("MyApp.views.MyView");
 ```
 
 ## Defining a Template
