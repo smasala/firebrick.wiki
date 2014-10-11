@@ -14,7 +14,7 @@ define(function(){
 });
 ```
 
-**Note: ** `create` is called instead of `defined`, this means that the controller `init()` is also fired. The controller is also returned. This is optional. The controller can always be fetched with `Firebrick.get()` but returning the controller will pass the controller back to the requirejs function as an argument when this controller was required.
+**Note:** `create` is called instead of `defined`, this means that the controller `init()` is also fired. The controller is also returned. This is optional. The controller can always be fetched with `Firebrick.get()` but returning the controller will pass the controller back to the requirejs function as an argument when this controller was required.
 
 ## Getting dependencies
 
