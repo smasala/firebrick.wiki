@@ -51,11 +51,11 @@ console.info(b)
 
 /*** output ***/
 Object{
-    _classname:"B",
-    _super: Object { name="bob", _classname="A", age: 120},
-    extend: "A",
-    name: "bob",
-    surname: "xyz",
-    age: 50
+    _classname: "B"	
+    age: 50	
+    extend: "A"	
+    name: "bob"	
+    surname: "xyz"
+    __proto__: Object { name="bob", age=120, _classname="A"}
 }
 ```
