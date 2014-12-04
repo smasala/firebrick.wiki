@@ -27,7 +27,7 @@ Another way to simply return the class it to use `Firebrick.get("nameofclass")`
                  },
                  scope:this
             })
-            this.callParent(); //important
+            this.callParent(arguments); //important
         }
     });
 ```
